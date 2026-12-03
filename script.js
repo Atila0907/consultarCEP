@@ -6,6 +6,12 @@ const resultado = document.getElementById("resultado");
 
 botaoBuscar.addEventListener("click", consultarCep);
 
+campoCep.addEventListener("keydown", (evento) => {
+    if (evento.key === "Enter") {
+        consultarCep();
+    }
+});
+
 async function consultarCep() {
 
     // Captura o CEP digitado
@@ -70,9 +76,5 @@ async function consultarCep() {
         mensagem.textContent = "Erro ao consultar o CEP. Verifique sua conexão.";
 
     }
-    campoCep.addEventListener("keydown", (evento) => {
-    if (evento.key === "Enter") {
-        consultarCep();
-    }
-});
+    
 }
