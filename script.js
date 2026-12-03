@@ -6,12 +6,6 @@ const resultado = document.getElementById("resultado");
 
 botaoBuscar.addEventListener("click", consultarCep);
 
-campoCep.addEventListener("keydown", (evento) => {
-    if (evento.key === "Enter") {
-        consultarCep();
-    }
-});
-
 async function consultarCep() {
 
     // Captura o CEP digitado
